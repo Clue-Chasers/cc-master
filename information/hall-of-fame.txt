@@ -192,7 +192,7 @@ For future updates to the leaderboard, feel free to post any eligible entries in
         "inline": true
       },         {
         "name": "__50 Category no skips__",
-        "value": "⬥ 0:45:16 - [Jere](https://youtu.be/W7hXgsOEhIQ?si=we-9oQY8F0g-yify&t=3190)\n⬥ 0:45:47 - [Quills](https://youtu.be/q8P6U9HW0bE?si=30SjV8gtQC5jpnC5&t=10)\n⬥ 0:46:37 - [Uther](https://youtu.be/9yGYjiLtWxE?si=g7zullknwXQJVn7y&t=170)\n⬥ 0:49:07 - [setmefree](https://youtu.be/PcZQzi-ShkM?si=tVRelus3uiVeOp3y)\n⬥ 0:49:36 - [Phyzzix4PF](https://www.youtube.com/watch?v=KktwEHIAma4)",
+        "value": "⬥ 0:44:29 - [Quills](https://youtu.be/2L7Y44N2H5g?si=jRTR7bUeoyrOOeIq&t=6)\n⬥ 0:45:16 - [Jere](https://youtu.be/W7hXgsOEhIQ?si=we-9oQY8F0g-yify&t=3190)\n⬥ 0:46:37 - [Uther](https://youtu.be/9yGYjiLtWxE?si=g7zullknwXQJVn7y&t=170)\n⬥ 0:49:07 - [setmefree](https://youtu.be/PcZQzi-ShkM?si=tVRelus3uiVeOp3y)\n⬥ 0:49:36 - [Phyzzix4PF](https://www.youtube.com/watch?v=KktwEHIAma4)",
         "inline": true
       },
       {
@@ -202,7 +202,7 @@ For future updates to the leaderboard, feel free to post any eligible entries in
       },
             {
         "name": "__25 Category no skips__",
-        "value": "⬥ 0:21:09 - [Jere](https://youtu.be/M8FFqkMVCCw?si=_YNPsm2ulnaYBpDX&t=5)\n⬥ 0:21:28 - [Quills](https://youtu.be/q8P6U9HW0bE?si=UrLF_n_vZ8fcuzCM&t=1469)\n⬥ 0:21:41 - [setmefree](https://www.youtube.com/watch?v=00n-mjiMXrk)\n⬥ 0:22:07 - [Uther](https://youtu.be/9yGYjiLtWxE?si=DYpx_qwEofzjHGR0&t=1266)\n⬥ 0:24:01 - [Phyzzix4PF](https://www.youtube.com/watch?v=KktwEHIAma4)",
+        "value": "⬥ 0:19:56 - [Quills](https://youtu.be/2L7Y44N2H5g?si=tgNGMYPem-8AgWR5&t=156)\n⬥ 0:21:09 - [Jere](https://youtu.be/M8FFqkMVCCw?si=_YNPsm2ulnaYBpDX&t=5)\n⬥ 0:21:41 - [setmefree](https://www.youtube.com/watch?v=00n-mjiMXrk)\n⬥ 0:22:07 - [Uther](https://youtu.be/9yGYjiLtWxE?si=DYpx_qwEofzjHGR0&t=1266)\n⬥ 0:24:01 - [Phyzzix4PF](https://www.youtube.com/watch?v=KktwEHIAma4)",
         "inline": true
       },
       {
