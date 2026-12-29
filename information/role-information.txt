@@ -11,7 +11,7 @@
     "fields": [
       {
         "name": "__Clue Role System__",
-        "value": "⬥ Rankings are based on the total Treasure Trail points on your account, pulled directly from the hiscores.\n•  To get a clue role, either set your RSN with /setrsn yourrsn, then run /clues in <#333343575737892864> to update your clue info, or use the embed at the bottom of this page.\n•  To simply look up your clue role or how many points you or someone else received use `/lookup rsn` command.\n• Having a clue role also lets you post in <#395523570870255616> and <#332814886872678400>."
+        "value": "⬥ Rankings are based on the total Treasure Trail points on your account, pulled directly from the hiscores.\n•  To get a clue role, either set your RSN with `/setrsn yourrsn`, then run `/clues` in <#333343575737892864> to update your clue info, or use the embed at the bottom of this page.\n•  To simply look up your clue role or how many points you or someone else received use `/lookup rsn` command.\n• Having a clue role also lets you post in <#395523570870255616> and <#332814886872678400>."
       },
             {
         "name": "__Clue Role Breakdown__",
