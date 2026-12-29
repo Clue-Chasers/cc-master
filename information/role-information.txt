@@ -1,1 +1,40 @@
-test
+.tag:roles
+{
+  "embed": {
+    "title": "__**Server Roles**__",
+    "url": "",
+    "description": "",
+    "thumbnail": {
+      "url": "https://i.imgur.com/z8pJBTc.png"
+    },
+    "color": 12745742,
+    "fields": [
+      {
+        "name": "__Clue Role System__",
+        "value": "⬥ Rankings are based on the total Treasure Trail points on your account, pulled directly from the hiscores.\n•  To get a clue role, either set your RSN with /setrsn yourrsn, then run /clues in <#333343575737892864> to update your clue info, or use the embed at the bottom of this page.\n•  To simply look up your clue role or how many points you or someone else received use `/lookup rsn` command.\n• Having a clue role also lets you post in <#395523570870255616> and <#332814886872678400>."
+      },
+            {
+        "name": "__Clue Role Breakdown__",
+        "value": "\n\n⬥ <@&1587545335771697244> (1,000 points)\n⬥ <@&1587545456156737577> (2,000 points)\n⬥ <@&1587545516617498808> (5,000 points)\n⬥ <@&1587545527946317855> (7,500 points)\n⬥ <@1587545533386592386> (10,000 points)\n⬥ <@&1587545818603327702> (12,500 points)\n⬥ <@&1587545878040678561> (20,000 points)\n⬥ <@&1587545907262652456> (30,000 points)\n⬥ <@&1587545948152926368> (50,000 points)\n⬥ <@&1587546003760746516> (75,000 points)\n⬥ <@&1587546031053086780> (100,000 points)\n⬥ <@&1587546060618735616> (200,000 points)\n⬥ <@&1587546105510633723> (300,000 points)\n⬥ <@&1587546108748370022> (400,000 points)\n⬥ <@&1587546111671800008> (500,000 points)\n⬥ <@&1587546259974263042> (750,000 points)\n⬥ <@&1587546299392073740> (1,000,000 points)\n⬥ <@&1587546381860741150> (1,500,000 points)\n⬥ <@&1587546409513779250> (2,000,000 points)\n⬥ <@&534028503084040204> - Exclusive role for Top 50s on any of the clue hiscores."
+      },
+      {
+        "name": "__HoF Roles Breakdown__",
+        "value": "⬥ There are currently thirteen obtainable roles by completing the in-game collection logs.\n • These roles are assigned upon submission in <#765478301581574164> and periodically added to <#581552255581290506>."
+      },
+      {
+        "name": "__Obtainable Base Clue Titles__",
+        "value": "⬥ <:Easy:633728862039179294> <@&923228914229325854> - requires `the Gold Digger` title.\n⬥ <:Medium:633728704438075435> <@&923229123978088469> - requires `Clueless` title.\n⬥ <:Hard:633728361918758930> <@&923228832260055130> - requires `Double Agent` base title.\n⬥ <:Elite:633732493228638209> <@&923228731638685736> - requires `the Clue Chaser` base title.\n⬥ <:Master:1019920500807450666> <@&923228589288218685>  - requires `Master of Clues` base title.\n⬥ <:tt_points:1051567584237064233> <@&1064628552483483779> - requires all of the above."
+      },
+      {
+        "name": "__Obtainable Golden Clue Titles__",
+        "value": "⬥ <:gda:1180951435576356964> <@&923203751156789308> - requires `Double Agent` golden title.\n⬥ <:gcc:1180951432262848614> <@&923203960737787964> - requires `the Clue Chaser` golden title.\n⬥ <:gmoc:1180951429867917322> <@&923204050420391976> - requires `Master of Clues` golden title."
+      },
+      {
+        "name": "__Obtainable Golden Clue Combination Titles__",
+        "value": "⬥ <:gdagcc:1180951481927614594> <@&1180984434938355763> - requires golden `Double Agent` | `the Clue Chaser` title.\n⬥ <:gdagmoc:1180951478446342154> <@&1039216605944610877> - requires golden `Double Agent` | `Master of Clues` title.\n⬥ <:gccgmoc:1180951483584368700> <@&1003730869128798248> - requires golden `the Clue Chaser` | `Master of Clues` title.\n⬥ <:gdagccgmoc:1180951476948967525> <@&1039217204740247653> - requires all of the above."
+      }
+    ]
+  }
+}
+.embed:json
+.
